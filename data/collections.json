@@ -1,0 +1,23 @@
+{
+  "collections": [
+    {
+      "id": "c302f25e-bd2d-4c04-abd1-b279d31ff828",
+      "name": "Carta",
+      "fields": [
+        {
+          "id": "raridade",
+          "name": "Raridade",
+          "type": "enum",
+          "config": {
+            "values": [
+              "Comum",
+              "Rara",
+              "Épica"
+            ]
+          }
+        }
+      ],
+      "createdAt": "2026-01-01T17:39:32.911Z"
+    }
+  ]
+}
